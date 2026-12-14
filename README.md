@@ -253,4 +253,4 @@
 
 [0]:https://img.shields.io/badge/year-2026%2F2027-blue
 [1]:https://img.shields.io/badge/status-ongoing-green
-[2]:https://img.shields.io/badge/progress-50/100-yellow
+[2]:https://img.shields.io/badge/progress-60/100-yellow
